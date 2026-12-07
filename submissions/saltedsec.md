@@ -14,7 +14,7 @@
 
 ### 4주차
 - 26-w04-calculator (Pages): https://saltedsec.github.io/calculator/
-- 26-w04-profilecard (Pages): 
+- 26-w04-profilecard (Pages): https://saltedsec.github.io/profilecard/
 
 ### 5주차
 - 26-w05-web-inline (Pages): https://saltedsec.github.io/web-inline/
